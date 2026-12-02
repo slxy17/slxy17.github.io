@@ -1,4 +1,3 @@
-
 document.addEventListener("DOMContentLoaded", () => {
     const calendar = document.getElementById("calendar");
     const modal = document.getElementById("modal");
