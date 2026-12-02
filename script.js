@@ -26,7 +26,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     const surprises = {
-        1: { title: "Una cosa per te ❤️", text: "Ho iniziato a prepararti una cosa, ma non ti dirò ancora niente." },
+        1: { title: "Una cosa per te 💜", text: "Ho iniziato a prepararti una cosa, ma non ti dirò ancora niente." },
         2: { title: "Non è un regalo qualsiasi", text: "Ci sto dedicando un po' di tempo, quindi spero proprio che ti piaccia." },
         3: { title: "Un piccolo indizio", text: "Non è una cosa che ho comprato e basta. C'è anche un po' del mio lavoro." },
         4: { title: "Devi avere pazienza", text: "Lo so che sei curiosa, ma se ti dicessi tutto adesso rovinerei la sorpresa." },
