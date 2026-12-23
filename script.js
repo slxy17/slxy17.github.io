@@ -8,7 +8,7 @@ document.addEventListener("DOMContentLoaded", () => {
     const modalImageContainer = document.getElementById("modalImageContainer");
     const closeModal = document.getElementById("closeModal");
     const year = 2026;
-    const testDay = null;
+    const testDay = 29;
     let animationRunning = false;
 
     const images = [
