@@ -49,7 +49,7 @@ document.addEventListener("DOMContentLoaded", () => {
         21: { title: "Ci sei vicina", text: "Hai qualche idea? Non vale chiedermi direttamente cosa sia." },
         22: { title: "Ultimi preparativi", text: "Devo solo finire di sistemare tutto per bene, poi sarà pronto." },
         23: { title: "Domani!", text: "Basta indizi, domani finalmente potrai vedere cosa ti ho preparato." },
-        24: { title: "Buon Natale, amore mio! ❤️", text: "L'ho fatto io, pensando a te e a quanto sei importante per me. Ci ho messo tempo, pazienza e un sacco di attenzione, perché volevo regalarti qualcosa di diverso dal solito. Spero che ti piaccia e che ogni volta che lo guarderai ti ricorderai di me. Ti amo ❤️" }
+        24: { title: "Buona Vigilia amoremioo! 💜", text: "Prankkkk. Purtroppo non sono riuscito a dartelo prima quindi dovrai aspettare un altro pochettino. Spero che ti piaccia e che ogni volta che lo guarderai ti ricorderai di me. Tiamo da impazzire 💜" }
     };
 
     function getCurrentDay() {
